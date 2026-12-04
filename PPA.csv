@@ -1,0 +1,433 @@
+Professeur;Jour;Horaire;Durée;Type de séance;Salle / Laboratoire;Spécialité
+ABDELLAOUI.A;LUNDI;14:00 à 15:30;1.5 Heure(s);TD;A219;Electronique-3 ING-G11-S1
+ABDELLAOUI.A;MARDI;11:30 à 13:00;1.5 Heure(s);Cours;A315;Electrotechnique-1 ING-G11-S1
+ABDELLI.M;DIMANCHE;08:30 à 10:00;1.5 Heure(s);Cours;A303;Electronique-L2-G11-S1
+ABDELLI.M;DIMANCHE;10:00 à 11:30;1.5 Heure(s);TD;A303;Electronique-L2-G11-S1
+ABDELLI.M;JEUDI;08:30 à 10:00;1.5 Heure(s);Cours;A315;Electrotechnique-1 ING-G11-S1
+ABDELLI.M;JEUDI;10:00 à 11:30;1.5 Heure(s);TD;A315;Electrotechnique-1 ING-G11-S1
+AMMOUR.O;MARDI;08:30 à 10:00;1.5 Heure(s);TP;LAPI;Electronique-4 ING-G11-S1
+AMMOUR.O;MARDI;10:00 à 11:30;1.5 Heure(s);TP;LAPI;Electronique-4 ING-G11-S1
+ATTAR.F;MARDI;08:30 à 10:00;1.5 Heure(s);TP;LFELN2;Electrotechnique-L3-G11-S1
+ATTAR.F;MARDI;08:30 à 10:00;1.5 Heure(s);TP;Non spécifié;Electrotechnique-3 ING-G11-S1
+ATTAR.F;MARDI;10:00 à 11:30;1.5 Heure(s);TP;LFELN2;Electrotechnique-L3-G11-S1
+ATTAR.F;MARDI;10:00 à 11:30;1.5 Heure(s);TP;Non spécifié;Electrotechnique-3 ING-G11-S1
+ATTIA.S;LUNDI;08:30 à 10:00;1.5 Heure(s);Cours;LME2;Electrotechnique-3 ING-G11-S1
+ATTIA.S;LUNDI;10:00 à 11:30;1.5 Heure(s);Cours;LME2;Electrotechnique-3 ING-G11-S1
+BECHLAGHEM.F;LUNDI;14:00 à 15:30;1.5 Heure(s);TP;LFELN2;Electronique-L3-G11-S1
+BECHLAGHEM.F;JEUDI;10:00 à 11:30;1.5 Heure(s);TP;LLOG01;Electronique-3 ING-G11-S1
+BECHLAGHEM.F;JEUDI;11:30 à 13:00;1.5 Heure(s);TP;LLOG01;Electronique-3 ING-G11-S1
+BELABBACI.O;MARDI;08:30 à 10:00;1.5 Heure(s);Cours;A304;Electrotechnique-L2-G11-S1
+BELABBACI.O;MARDI;10:00 à 11:30;1.5 Heure(s);TD;A304;Electrotechnique-L2-G11-S1
+BELABBACI.O;MARDI;14:00 à 15:30;1.5 Heure(s);TD;A315;Electrotechnique-1 ING-G11-S1
+BELABBACI.O;MERCREDI;14:00 à 15:30;1.5 Heure(s);Cours;A315;Electrotechnique-1 ING-G11-S1
+BELABBACI.O;JEUDI;08:30 à 10:00;1.5 Heure(s);Cours;Non spécifié;Electrotechnique-L2-G11-S1
+BELABBACI.O;JEUDI;10:00 à 11:30;1.5 Heure(s);TD;A304;Electrotechnique-L2-G11-S1
+BELABBACI.O;JEUDI;11:30 à 13:00;1.5 Heure(s);TD;A304;Electrotechnique-L2-G11-S1
+BELBACHIR.A;DIMANCHE;10:00 à 11:30;1.5 Heure(s);TP;LMC;Electronique-5 ING-G11-S1
+BELBACHIR.A;DIMANCHE;11:30 à 13:00;1.5 Heure(s);TP;LMC;Electronique-5 ING-G11-S1
+BELBACHIR.A;MERCREDI;10:00 à 11:30;1.5 Heure(s);Cours;A316;Electrotechnique-M2-G11-S1
+BELFILALI.H;LUNDI;11:30 à 13:00;1.5 Heure(s);Cours;A218;Electronique-5 ING-G11-S1
+BELFILALI.H;LUNDI;15:30 à 17:00;1.5 Heure(s);TP;LLOG02;Electronique-5 ING-G11-S1
+BELFILALI.H;MARDI;11:30 à 13:00;1.5 Heure(s);Cours;A220;Electronique-4 ING-G11-S1
+BENADDA.B;DIMANCHE;08:30 à 10:00;1.5 Heure(s);Cours;A218;Electronique-5 ING-G11-S1
+BENADDA.B;DIMANCHE;10:00 à 11:30;1.5 Heure(s);TP;LMC;Electronique-5 ING-G11-S1
+BENADDA.B;DIMANCHE;11:30 à 13:00;1.5 Heure(s);TP;LMC;Electronique-5 ING-G11-S1
+BENADDA.B;LUNDI;14:00 à 15:30;1.5 Heure(s);TP;LFELN2;Electronique-L3-G11-S1
+BENAHMED.N;DIMANCHE;08:30 à 10:00;1.5 Heure(s);Cours;A311;Electronique-M1-G11-S1
+BENAHMED.N;DIMANCHE;14:00 à 15:30;1.5 Heure(s);TP;Non spécifié;Electronique-M1-G11-S1
+BENAHMED.N;DIMANCHE;15:30 à 17:00;1.5 Heure(s);Cours;LMES;Electronique-M1-G11-S1
+BENAHMED.N;MARDI;14:00 à 15:30;1.5 Heure(s);Cours;A216;Electronique-M2-G11-S1
+BENAHMED.N;JEUDI;08:30 à 10:00;1.5 Heure(s);Cours;A311;Electronique-M1-G11-S1
+BENAHMED.N;JEUDI;10:00 à 11:30;1.5 Heure(s);TD;A311;Electronique-M1-G11-S1
+BENAISSA.M;DIMANCHE;08:30 à 10:00;1.5 Heure(s);Cours;A219;Electronique-3 ING-G11-S1
+BENAISSA.M;DIMANCHE;10:00 à 11:30;1.5 Heure(s);TD;A219;Electronique-3 ING-G11-S1
+BENAISSA.M;DIMANCHE;14:00 à 15:30;1.5 Heure(s);Cours;A220;Electronique-4 ING-G11-S1
+BENAISSA.M;DIMANCHE;15:30 à 17:00;1.5 Heure(s);TD;A220;Electronique-4 ING-G11-S1
+BENAISSA.M;MERCREDI;08:30 à 10:00;1.5 Heure(s);Cours;A219;Electronique-3 ING-G11-S1
+BENARIBA.H;DIMANCHE;14:00 à 15:30;1.5 Heure(s);TP;LABINFA03;Electrotechnique-M2-G11-S1
+BENARIBA.H;DIMANCHE;15:30 à 17:00;1.5 Heure(s);TP;LABINFA03;Electrotechnique-M2-G11-S1
+BENARIBA.H;LUNDI;08:30 à 10:00;1.5 Heure(s);TP;LABINFA01;Electrotechnique-M2-G11-S1
+BENARIBA.H;LUNDI;10:00 à 11:30;1.5 Heure(s);TP;LABINFA01;Electrotechnique-M2-G11-S1
+BENARIBA.H;MARDI;11:30 à 13:00;1.5 Heure(s);Cours;A316;Electrotechnique-M2-G11-S1
+BENARIBA.H;MARDI;14:00 à 15:30;1.5 Heure(s);TP;LABINFA08;Electronique-M1-G11-S1
+BENARIBA.H;MARDI;15:30 à 17:00;1.5 Heure(s);TP;LABINFA08;Electronique-M1-G11-S1
+BENBEKHTI.F;LUNDI;08:30 à 10:00;1.5 Heure(s);Cours;A309;Electronique-3 ING-G11-S1
+BENBEKHTI.F;LUNDI;10:00 à 11:30;1.5 Heure(s);Cours;Non spécifié;Electronique-3 ING-G11-S1
+BENBEKHTI.F;LUNDI;10:00 à 11:30;1.5 Heure(s);Cours;Non spécifié;Electronique-L3-G11-S1
+BENBEKHTI.F;LUNDI;11:30 à 13:00;1.5 Heure(s);TD;A309;Electronique-L3-G11-S1
+BENBEKHTI.F;MARDI;08:30 à 10:00;1.5 Heure(s);TD;A219;Electronique-3 ING-G11-S1
+BENBEKHTI.F;MERCREDI;08:30 à 10:00;1.5 Heure(s);TP;LABINFA12;Electronique-L3-G11-S1
+BENBEKHTI.F;MERCREDI;10:00 à 11:30;1.5 Heure(s);TP;LABINFA12;Electronique-L3-G11-S1
+BENBEKHTI.F;MERCREDI;14:00 à 15:30;1.5 Heure(s);TP;LABINFB14;Electronique-3 ING-G11-S1
+BENBEKHTI.F;MERCREDI;15:30 à 17:00;1.5 Heure(s);TP;LABINFB14;Electronique-3 ING-G11-S1
+BENGRINE.F;MERCREDI;08:30 à 10:00;1.5 Heure(s);Cours;A302;Automatique-L2-G11-S1
+BENGRINE.F;MERCREDI;10:00 à 11:30;1.5 Heure(s);TD;A302;Automatique-L2-G11-S1
+BENGRINE.F;MERCREDI;11:30 à 13:00;1.5 Heure(s);TD;A302;Automatique-L2-G11-S1
+BENHABIB.M;LUNDI;10:00 à 11:30;1.5 Heure(s);Cours;A301;Electrotechnique-M1-G11-S1
+BENHABIB.M;LUNDI;11:30 à 13:00;1.5 Heure(s);TD;A301;Electrotechnique-M1-G11-S1
+BENHABIB.M;MERCREDI;11:30 à 13:00;1.5 Heure(s);Cours;A301;Electrotechnique-M1-G11-S1
+BENHABIB.M;MERCREDI;14:00 à 15:30;1.5 Heure(s);TP;numériques;Electrotechnique-M1-G11-S1
+BENHADDA.Y;MARDI;08:30 à 10:00;1.5 Heure(s);TP;LAPI;Electronique-4 ING-G11-S1
+BENHADDA.Y;MARDI;10:00 à 11:30;1.5 Heure(s);TP;LAPI;Electronique-4 ING-G11-S1
+BENHADDA.Y;MERCREDI;08:30 à 10:00;1.5 Heure(s);Cours;A316;Electrotechnique-M2-G11-S1
+BENHADDA.Y;MERCREDI;10:00 à 11:30;1.5 Heure(s);Cours;A220;Electronique-4 ING-G11-S1
+BENHADDA.Y;MERCREDI;11:30 à 13:00;1.5 Heure(s);TD;A220;Electronique-4 ING-G11-S1
+BENHADDA.Y;JEUDI;10:00 à 11:30;1.5 Heure(s);Cours;A316;Electrotechnique-M2-G11-S1
+BENHADDA.Y;JEUDI;11:30 à 13:00;1.5 Heure(s);TD;A316;Electrotechnique-M2-G11-S1
+BENKHALED.M;DIMANCHE;10:00 à 11:30;1.5 Heure(s);Cours;LABINFA08;Electrotechnique-L2-G11-S1
+BENKHALED.M;DIMANCHE;11:30 à 13:00;1.5 Heure(s);Cours;LABINFA08;Electrotechnique-L2-G11-S1
+BENKHALED.M;DIMANCHE;14:00 à 15:30;1.5 Heure(s);Cours;Non spécifié;Electrotechnique-L2-G11-S1
+BENKHALED.M;LUNDI;11:30 à 13:00;1.5 Heure(s);Cours;A313;Automatique-M1 AII-G11-S1
+BENKHALED.M;MERCREDI;08:30 à 10:00;1.5 Heure(s);TP;LABINFB14;Automatique-M1 AII-G11-S1
+BENKHALED.M;MERCREDI;10:00 à 11:30;1.5 Heure(s);TP;LABINFB14;Automatique-M1 AII-G11-S1
+BENMANSOUR.M;LUNDI;14:00 à 15:30;1.5 Heure(s);TP;LME1;Automatique-M1 AII-G11-S1
+BENMANSOUR.M;LUNDI;15:30 à 17:00;1.5 Heure(s);TP;Non spécifié;Automatique-M1 AII-G11-S1
+BENMANSOUR.M;MERCREDI;11:30 à 13:00;1.5 Heure(s);Cours;Non spécifié;Automatique-M1 AII-G11-S1
+BENMANSOUR.S;MARDI;08:30 à 10:00;1.5 Heure(s);Cours;A313;Automatique-M1 AII-G11-S1
+BENMANSOUR.S;MARDI;10:00 à 11:30;1.5 Heure(s);TD;A313;Automatique-M1 AII-G11-S1
+BENMANSOUR.S;MARDI;11:30 à 13:00;1.5 Heure(s);Cours;A313;Automatique-M1 AII-G11-S1
+BENMANSOUR.S;MERCREDI;08:30 à 10:00;1.5 Heure(s);TP;LABINFB14;Automatique-M1 AII-G11-S1
+BENMANSOUR.S;MERCREDI;10:00 à 11:30;1.5 Heure(s);TP;LABINFB14;Automatique-M1 AII-G11-S1
+BENMANSOUR.S;JEUDI;08:30 à 10:00;1.5 Heure(s);Cours;A216;Electronique-M2-G11-S1
+BENMANSOUR.S;JEUDI;10:00 à 11:30;1.5 Heure(s);TD;A216;Electronique-M2-G11-S1
+BENREZZAK.N;LUNDI;11:30 à 13:00;1.5 Heure(s);Cours;Non spécifié;Electrotechnique-L3-G11-S1
+BENREZZAK.N;LUNDI;11:30 à 13:00;1.5 Heure(s);Cours;Non spécifié;Electrotechnique-3 ING-G11-S1
+BENREZZAK.N;LUNDI;15:30 à 17:00;1.5 Heure(s);TP;LLOG02;Electronique-5 ING-G11-S1
+BENREZZAK.N;MARDI;08:30 à 10:00;1.5 Heure(s);TP;LFELN2;Electrotechnique-L3-G11-S1
+BENREZZAK.N;MARDI;08:30 à 10:00;1.5 Heure(s);TP;Non spécifié;Electrotechnique-3 ING-G11-S1
+BENREZZAK.N;MARDI;10:00 à 11:30;1.5 Heure(s);TP;LFELN2;Electrotechnique-L3-G11-S1
+BENREZZAK.N;MARDI;10:00 à 11:30;1.5 Heure(s);TP;Non spécifié;Electrotechnique-3 ING-G11-S1
+BENREZZAK.N;MARDI;14:00 à 15:30;1.5 Heure(s);TD;Non spécifié;Electrotechnique-L3-G11-S1
+BENREZZAK.N;MARDI;14:00 à 15:30;1.5 Heure(s);TD;Non spécifié;Electrotechnique-3 ING-G11-S1
+BENREZZAK.N;MARDI;15:30 à 17:00;1.5 Heure(s);TD;Non spécifié;Electrotechnique-L3-G11-S1
+BENREZZAK.N;MARDI;15:30 à 17:00;1.5 Heure(s);TD;Non spécifié;Electrotechnique-3 ING-G11-S1
+BENSALAH.C;DIMANCHE;08:30 à 10:00;1.5 Heure(s);Cours;A314;Automatique-M2 AII-G11-S1
+BENSALAH.C;DIMANCHE;10:00 à 11:30;1.5 Heure(s);TD;A314;Automatique-M2 AII-G11-S1
+BENSALAH.C;DIMANCHE;15:30 à 17:00;1.5 Heure(s);TP;LAPI;Automatique-M2 AII-G11-S1
+BENSALAH.C;JEUDI;08:30 à 10:00;1.5 Heure(s);Cours;A218;Electronique-5 ING-G11-S1
+BENSALAH.C;JEUDI;10:00 à 11:30;1.5 Heure(s);TD;A218;Electronique-5 ING-G11-S1
+BENYAHIA.B;LUNDI;08:30 à 10:00;1.5 Heure(s);Cours;A220;Electronique-4 ING-G11-S1
+BENYAHIA.B;LUNDI;10:00 à 11:30;1.5 Heure(s);TD;A220;Electronique-4 ING-G11-S1
+BENYAROU.M;DIMANCHE;10:00 à 11:30;1.5 Heure(s);Cours;A216;Electronique-M2-G11-S1
+BENYAROU.M;DIMANCHE;11:30 à 13:00;1.5 Heure(s);TD;A216;Electronique-M2-G11-S1
+BENYAROU.M;MARDI;14:00 à 15:30;1.5 Heure(s);TP;LABINFA12;Automatique-M1 AII-G11-S1
+BENYAROU.M;MARDI;15:30 à 17:00;1.5 Heure(s);TP;LABINFA01;Automatique-M1 AII-G11-S1
+BENYAROU.M;JEUDI;08:30 à 10:00;1.5 Heure(s);Cours;A309;Electronique-L3-G11-S1
+BENYAROU.M;JEUDI;10:00 à 11:30;1.5 Heure(s);TD;A309;Electronique-L3-G11-S1
+BENYETTOU.A;DIMANCHE;14:00 à 15:30;1.5 Heure(s);TP;Non spécifié;Electronique-M1-G11-S1
+BENYETTOU.A;DIMANCHE;15:30 à 17:00;1.5 Heure(s);Cours;LMES;Electronique-M1-G11-S1
+BENYETTOU.A;MARDI;08:30 à 10:00;1.5 Heure(s);TP;LPFE;Electrotechnique-2 ING-G11-S1
+BENYETTOU.A;MARDI;10:00 à 11:30;1.5 Heure(s);TP;LPFE;Electrotechnique-2 ING-G11-S1
+BENYETTOU.A;MERCREDI;14:00 à 15:30;1.5 Heure(s);TP;LMELT;Automatique-L2-G11-S1
+BENYETTOU.A;MERCREDI;15:30 à 17:00;1.5 Heure(s);TP;LMELT;Automatique-L2-G11-S1
+BENZENINE.F;LUNDI;10:00 à 11:30;1.5 Heure(s);TP;LPHYS2;Electrotechnique-1 ING-G11-S1
+BENZENINE.F;LUNDI;11:30 à 13:00;1.5 Heure(s);TP;LPHYS2;Electrotechnique-1 ING-G11-S1
+BOUANATI.S;DIMANCHE;14:00 à 15:30;1.5 Heure(s);TP;Non spécifié;Electronique-M1-G11-S1
+BOUANATI.S;DIMANCHE;15:30 à 17:00;1.5 Heure(s);Cours;LMES;Electronique-M1-G11-S1
+BOUANATI.S;MERCREDI;08:30 à 10:00;1.5 Heure(s);Cours;A311;Electronique-M1-G11-S1
+BOUANATI.S;MERCREDI;10:00 à 11:30;1.5 Heure(s);TD;A311;Electronique-M1-G11-S1
+BOUANATI.S;MERCREDI;14:00 à 15:30;1.5 Heure(s);TP;LFELN2;Electrotechnique-L2-G11-S1
+BOUANATI.S;MERCREDI;15:30 à 17:00;1.5 Heure(s);TP;LFELN2;Electrotechnique-L2-G11-S1
+BOUANATI.S;JEUDI;11:30 à 13:00;1.5 Heure(s);TP;LFELN2;Electronique-4 ING-G11-S1
+BOUANATI.S;JEUDI;13:00 à 14:30;1.5 Heure(s);TP;LFELN2;Electronique-4 ING-G11-S1
+BOUAZZAOUI.A;DIMANCHE;14:00 à 15:30;1.5 Heure(s);TP;LMELT;Electronique-L2-G11-S1
+BOUAZZAOUI.A;DIMANCHE;15:30 à 17:00;1.5 Heure(s);TP;LMELT;Electronique-L2-G11-S1
+BOUAZZAOUI.A;MERCREDI;08:30 à 10:00;1.5 Heure(s);Cours;A301;Electrotechnique-M1-G11-S1
+BOUAZZAOUI.A;MERCREDI;10:00 à 11:30;1.5 Heure(s);TD;A301;Electrotechnique-M1-G11-S1
+BOUAZZAOUI.A;MERCREDI;14:00 à 15:30;1.5 Heure(s);TP;numériques;Electrotechnique-M1-G11-S1
+BOUDAOUD.C;LUNDI;08:30 à 10:00;1.5 Heure(s);Cours;A214;Electrotechnique-2 ING-G11-S1
+BOUDAOUD.C;LUNDI;10:00 à 11:30;1.5 Heure(s);TD;A214;Electrotechnique-2 ING-G11-S1
+BOUDAOUD.C;LUNDI;11:30 à 13:00;1.5 Heure(s);Cours;A214;Electrotechnique-2 ING-G11-S1
+BOUDAOUD.C;MARDI;14:00 à 15:30;1.5 Heure(s);Cours;A303;Electronique-L2-G11-S1
+BOUDAOUD.C;MARDI;15:30 à 17:00;1.5 Heure(s);TD;A303;Electronique-L2-G11-S1
+BOUDAOUD.C;JEUDI;08:30 à 10:00;1.5 Heure(s);TP;LABINFB14;Electrotechnique-2 ING-G11-S1
+BOUDAOUD.C;JEUDI;10:00 à 11:30;1.5 Heure(s);TP;LABINFA03;Electronique-L2-G11-S1
+BOUDAOUD.C;JEUDI;10:00 à 11:30;1.5 Heure(s);TP;LABINFB14;Electrotechnique-2 ING-G11-S1
+BOUDAOUD.C;JEUDI;11:30 à 13:00;1.5 Heure(s);TP;LABINFA03;Electronique-L2-G11-S1
+BOUDJEMAI.H;LUNDI;14:00 à 15:30;1.5 Heure(s);Cours;A310;Electrotechnique-L3-G11-S1
+BOUHAMAMA.M;DIMANCHE;08:30 à 10:00;1.5 Heure(s);Cours;LPFE;Electrotechnique-3 ING-G11-S1
+BOUHAMAMA.M;DIMANCHE;10:00 à 11:30;1.5 Heure(s);Cours;LPFE;Electrotechnique-3 ING-G11-S1
+BOUHMAMA.M;DIMANCHE;14:00 à 15:30;1.5 Heure(s);TP;Non spécifié;Electrotechnique-L3-G11-S1
+BOUHMAMA.M;DIMANCHE;14:00 à 15:30;1.5 Heure(s);TP;Non spécifié;Electrotechnique-3 ING-G11-S1
+BOUHMAMA.M;DIMANCHE;15:30 à 17:00;1.5 Heure(s);TP;LCE;Electrotechnique-L3-G11-S1
+BOUHMAMA.M;DIMANCHE;15:30 à 17:00;1.5 Heure(s);TP;Non spécifié;Electrotechnique-3 ING-G11-S1
+BOUHMAMA.M;MARDI;08:30 à 10:00;1.5 Heure(s);TP;LFELN2;Electrotechnique-L3-G11-S1
+BOUHMAMA.M;MARDI;10:00 à 11:30;1.5 Heure(s);TP;LFELN2;Electrotechnique-L3-G11-S1
+BOUKARABILA.S;DIMANCHE;08:30 à 10:00;1.5 Heure(s);TD;A315;Electrotechnique-1 ING-G11-S1
+BOUKARABILA.S;DIMANCHE;10:00 à 11:30;1.5 Heure(s);Cours;A214;Electrotechnique-2 ING-G11-S1
+BOUKARABILA.S;DIMANCHE;11:30 à 13:00;1.5 Heure(s);TD;A214;Electrotechnique-2 ING-G11-S1
+BOUKLI  HACENE.A;DIMANCHE;14:00 à 15:30;1.5 Heure(s);TP;Non spécifié;Electrotechnique-3 ING-G11-S1
+BOUKLI  HACENE.A;DIMANCHE;15:30 à 17:00;1.5 Heure(s);TP;Non spécifié;Electrotechnique-3 ING-G11-S1
+BOUKLI  HACENE.A;LUNDI;08:30 à 10:00;1.5 Heure(s);Cours;LME2;Electrotechnique-3 ING-G11-S1
+BOUKLI  HACENE.A;LUNDI;10:00 à 11:30;1.5 Heure(s);Cours;LME2;Electrotechnique-3 ING-G11-S1
+BOUKLI HACENE.A;DIMANCHE;14:00 à 15:30;1.5 Heure(s);TP;Non spécifié;Electrotechnique-L3-G11-S1
+BOUKLI HACENE.A;DIMANCHE;15:30 à 17:00;1.5 Heure(s);TP;LCE;Electrotechnique-L3-G11-S1
+BOUMEDIENE.A;MARDI;14:00 à 15:30;1.5 Heure(s);TP;LMELT;Electrotechnique-L2-G11-S1
+BOUMEDIENE.A;MARDI;15:30 à 17:00;1.5 Heure(s);TP;LMELT;Electrotechnique-L2-G11-S1
+BOURI.S;MERCREDI;08:30 à 10:00;1.5 Heure(s);Cours;Non spécifié;Electronique-L2-G11-S1
+BOURI.S;MERCREDI;08:30 à 10:00;1.5 Heure(s);Cours;Non spécifié;Electrotechnique-L2-G11-S1
+BOURI.S;MERCREDI;10:00 à 11:30;1.5 Heure(s);TD;A303;Electronique-L2-G11-S1
+BOURI.S;MERCREDI;11:30 à 13:00;1.5 Heure(s);TD;A304;Electrotechnique-L2-G11-S1
+BOURSALI.A;DIMANCHE;14:00 à 15:30;1.5 Heure(s);TP;LPFE;Electronique-3 ING-G11-S1
+BOURSALI.A;DIMANCHE;15:30 à 17:00;1.5 Heure(s);TP;LPFE;Electronique-3 ING-G11-S1
+BOURSALI.A;MARDI;08:30 à 10:00;1.5 Heure(s);TP;LFELN2;Electrotechnique-L3-G11-S1
+BOURSALI.A;MARDI;10:00 à 11:30;1.5 Heure(s);TP;LFELN2;Electrotechnique-L3-G11-S1
+BOURSALI.A;JEUDI;08:30 à 10:00;1.5 Heure(s);Cours;Non spécifié;Electrotechnique-L3-G11-S1
+BOURSALI.A;JEUDI;08:30 à 10:00;1.5 Heure(s);Cours;Non spécifié;Electrotechnique-3 ING-G11-S1
+BOURSALI.A;JEUDI;10:00 à 11:30;1.5 Heure(s);Cours;A213;Electrotechnique-3 ING-G11-S1
+BOUSAHLA.M;DIMANCHE;11:30 à 13:00;1.5 Heure(s);Cours;A219;Electronique-3 ING-G11-S1
+BOUSAHLA.M;LUNDI;11:30 à 13:00;1.5 Heure(s);TD;A219;Electronique-3 ING-G11-S1
+BOUSAHLA.M;MARDI;10:00 à 11:30;1.5 Heure(s);TP;LABINFA08;Electronique-3 ING-G11-S1
+BOUSAHLA.M;MARDI;11:30 à 13:00;1.5 Heure(s);TP;LABINFA08;Electronique-3 ING-G11-S1
+BRIKCI  NIGASSA.M;MERCREDI;11:30 à 13:00;1.5 Heure(s);Cours;Non spécifié;Electrotechnique-3 ING-G11-S1
+BRIKCI NIGASSA.A;JEUDI;08:30 à 10:00;1.5 Heure(s);Cours;A220;Electronique-4 ING-G11-S1
+BRIKCI NIGASSA.M;LUNDI;08:30 à 10:00;1.5 Heure(s);Cours;A216;Electronique-M2-G11-S1
+BRIKCI NIGASSA.M;LUNDI;14:00 à 15:30;1.5 Heure(s);TD;A216;Electronique-M2-G11-S1
+BRIKCI NIGASSA.M;MERCREDI;08:30 à 10:00;1.5 Heure(s);TP;LEP;Electrotechnique-L3-G11-S1
+BRIKCI NIGASSA.M;MERCREDI;10:00 à 11:30;1.5 Heure(s);TP;LEP;Electrotechnique-L3-G11-S1
+BRIKCI NIGASSA.M;MERCREDI;11:30 à 13:00;1.5 Heure(s);Cours;Non spécifié;Automatique-L3-G11-S1
+BRIKCI NIGASSA.M;MERCREDI;14:00 à 15:30;1.5 Heure(s);Cours;A310;Electrotechnique-L3-G11-S1
+BRIKCI NIGASSA.M;JEUDI;10:00 à 11:30;1.5 Heure(s);Cours;A310;Electrotechnique-L3-G11-S1
+BRIKCI NIGASSA.M;JEUDI;11:30 à 13:00;1.5 Heure(s);TD;A310;Electrotechnique-L3-G11-S1
+CHAREF.M;LUNDI;10:00 à 11:30;1.5 Heure(s);Cours;A314;Automatique-M2 AII-G11-S1
+CHERIF.H;MERCREDI;14:00 à 15:30;1.5 Heure(s);TP;numériques;Electrotechnique-M1-G11-S1
+CHIALI.I;MERCREDI;10:00 à 11:30;1.5 Heure(s);Cours;A219;Electronique-3 ING-G11-S1
+CHIALI.I;MERCREDI;14:00 à 15:30;1.5 Heure(s);TP;LABINFB14;Electronique-3 ING-G11-S1
+CHIALI.I;MERCREDI;15:30 à 17:00;1.5 Heure(s);TP;LABINFB14;Electronique-3 ING-G11-S1
+DEBBAL.I;MARDI;08:30 à 10:00;1.5 Heure(s);Cours;A307;Automatique-L3-G11-S1
+DEBBAL.I;MARDI;10:00 à 11:30;1.5 Heure(s);Cours;A307;Automatique-L3-G11-S1
+DEKALI.Z;LUNDI;10:00 à 11:30;1.5 Heure(s);TP;LABINFA12;Electronique-M2-G11-S1
+DEKALI.Z;LUNDI;11:30 à 13:00;1.5 Heure(s);TP;LABINFA12;Electronique-M2-G11-S1
+DEKALI.Z;LUNDI;14:00 à 15:30;1.5 Heure(s);Cours;A213;Electrotechnique-3 ING-G11-S1
+DEKALI.Z;MARDI;08:30 à 10:00;1.5 Heure(s);Cours;A216;Electronique-M2-G11-S1
+DEKALI.Z;MARDI;10:00 à 11:30;1.5 Heure(s);TD;A216;Electronique-M2-G11-S1
+DEKALI.Z;MERCREDI;08:30 à 10:00;1.5 Heure(s);Cours;A213;Electrotechnique-3 ING-G11-S1
+DEKALI.Z;MERCREDI;10:00 à 11:30;1.5 Heure(s);Cours;A213;Electrotechnique-3 ING-G11-S1
+DEROUICHE.S;LUNDI;14:00 à 15:30;1.5 Heure(s);Cours;A304;Electrotechnique-L2-G11-S1
+DEROUICHE.S;MERCREDI;08:30 à 10:00;1.5 Heure(s);TP;LABINFA12;Electronique-L3-G11-S1
+DEROUICHE.S;MERCREDI;10:00 à 11:30;1.5 Heure(s);TP;LABINFA12;Electronique-L3-G11-S1
+DERRAZ.F;DIMANCHE;08:30 à 10:00;1.5 Heure(s);Cours;A220;Electronique-4 ING-G11-S1
+DERRAZ.F;DIMANCHE;10:00 à 11:30;1.5 Heure(s);TD;A220;Electronique-4 ING-G11-S1
+DERRAZ.F;DIMANCHE;14:00 à 15:30;1.5 Heure(s);Cours;A218;Electronique-5 ING-G11-S1
+DERRAZ.F;DIMANCHE;15:30 à 17:00;1.5 Heure(s);TD;A218;Electronique-5 ING-G11-S1
+DERRAZ.F;LUNDI;08:30 à 10:00;1.5 Heure(s);Cours;A218;Electronique-5 ING-G11-S1
+DERRAZ.F;LUNDI;10:00 à 11:30;1.5 Heure(s);TD;A218;Electronique-5 ING-G11-S1
+DERRAZ.F;LUNDI;11:30 à 13:00;1.5 Heure(s);Cours;A220;Electronique-4 ING-G11-S1
+DJENNATI.Z;DIMANCHE;10:00 à 11:30;1.5 Heure(s);TP;LMC;Electronique-5 ING-G11-S1
+DJENNATI.Z;DIMANCHE;11:30 à 13:00;1.5 Heure(s);TP;LMC;Electronique-5 ING-G11-S1
+DRIS.Y;DIMANCHE;08:30 à 10:00;1.5 Heure(s);Cours;Non spécifié;Automatique-L3-G11-S1
+DRIS.Y;DIMANCHE;08:30 à 10:00;1.5 Heure(s);Cours;Non spécifié;Electrotechnique-L3-G11-S1
+DRIS.Y;DIMANCHE;10:00 à 11:30;1.5 Heure(s);TD;A307;Automatique-L3-G11-S1
+DRIS.Y;LUNDI;08:30 à 10:00;1.5 Heure(s);Cours;A302;Automatique-L2-G11-S1
+DRIS.Y;LUNDI;10:00 à 11:30;1.5 Heure(s);TD;A302;Automatique-L2-G11-S1
+DRIS.Y;LUNDI;14:00 à 15:30;1.5 Heure(s);TP;LABINFA12;Automatique-L3-G11-S1
+DRIS.Y;LUNDI;15:30 à 17:00;1.5 Heure(s);TP;LABINFA12;Automatique-L3-G11-S1
+DRIS.Y;MERCREDI;14:00 à 15:30;1.5 Heure(s);TP;LMELT;Automatique-L2-G11-S1
+DRIS.Y;MERCREDI;15:30 à 17:00;1.5 Heure(s);TP;LMELT;Automatique-L2-G11-S1
+EL HATHOUT.A;MARDI;08:30 à 10:00;1.5 Heure(s);Cours;A316;Electrotechnique-M2-G11-S1
+EL HATHOUT.A;MARDI;10:00 à 11:30;1.5 Heure(s);TD;A316;Electrotechnique-M2-G11-S1
+EL HATHOUT.A;MERCREDI;08:30 à 10:00;1.5 Heure(s);Cours;A314;Automatique-M2 AII-G11-S1
+EL HATHOUT.A;MERCREDI;10:00 à 11:30;1.5 Heure(s);TD;A314;Automatique-M2 AII-G11-S1
+EL HATHOUT.A;JEUDI;08:30 à 10:00;1.5 Heure(s);Cours;A314;Automatique-M2 AII-G11-S1
+ELGORMA.M;DIMANCHE;10:00 à 11:30;1.5 Heure(s);TP;LABINFA12;Electrotechnique-1 ING-G11-S1
+ELGORMA.M;DIMANCHE;11:30 à 13:00;1.5 Heure(s);TP;LABINFA12;Electrotechnique-1 ING-G11-S1
+EN DEKMOUS.S;MERCREDI;14:00 à 15:30;1.5 Heure(s);TP;LABINFA12;Electrotechnique-2 ING-G11-S1
+EN DEKMOUS.S;MERCREDI;15:30 à 17:00;1.5 Heure(s);TP;LABINFA12;Electrotechnique-2 ING-G11-S1
+FEROUANI.G;DIMANCHE;10:00 à 11:30;1.5 Heure(s);TP;LABINFA12;Electrotechnique-1 ING-G11-S1
+FEROUANI.G;DIMANCHE;11:30 à 13:00;1.5 Heure(s);TP;LABINFA12;Electrotechnique-1 ING-G11-S1
+FEROUANI.G;DIMANCHE;14:00 à 15:30;1.5 Heure(s);Cours;A315;Electrotechnique-1 ING-G11-S1
+FEROUANI.G;DIMANCHE;15:30 à 17:00;1.5 Heure(s);TD;Non spécifié;Electrotechnique-1 ING-G11-S1
+FEROUANI.G;LUNDI;10:00 à 11:30;1.5 Heure(s);TP;LPHYS2;Electrotechnique-1 ING-G11-S1
+FEROUANI.G;LUNDI;11:30 à 13:00;1.5 Heure(s);TP;LPHYS2;Electrotechnique-1 ING-G11-S1
+FEROUANI.G;LUNDI;14:00 à 15:30;1.5 Heure(s);TD;Non spécifié;Electrotechnique-1 ING-G11-S1
+GHEFIR.F;DIMANCHE;11:30 à 13:00;1.5 Heure(s);Cours;A309;Electronique-L3-G11-S1
+GHEFIR.F;LUNDI;08:30 à 10:00;1.5 Heure(s);Cours;A310;Electrotechnique-L3-G11-S1
+GHEFIR.F;LUNDI;10:00 à 11:30;1.5 Heure(s);TD;A310;Electrotechnique-L3-G11-S1
+GORINE.A;LUNDI;08:30 à 10:00;1.5 Heure(s);Cours;A314;Automatique-M2 AII-G11-S1
+GORINE.A;LUNDI;10:00 à 11:30;1.5 Heure(s);TP;LABINFA12;Electronique-M2-G11-S1
+GORINE.A;LUNDI;11:30 à 13:00;1.5 Heure(s);TP;LABINFA12;Electronique-M2-G11-S1
+GORINE.A;LUNDI;14:00 à 15:30;1.5 Heure(s);TP;LABINFB14;Electronique-4 ING-G11-S1
+GORINE.A;LUNDI;15:30 à 17:00;1.5 Heure(s);TP;LABINFB14;Electronique-4 ING-G11-S1
+GORINE.A;MARDI;11:30 à 13:00;1.5 Heure(s);TD;A314;Automatique-M2 AII-G11-S1
+GORINE.A;MARDI;14:00 à 15:30;1.5 Heure(s);TP;LABINFB14;Automatique-M2 AII-G11-S1
+GORINE.A;MARDI;15:30 à 17:00;1.5 Heure(s);TP;LABINFB14;Automatique-M2 AII-G11-S1
+GUEN.A;LUNDI;08:30 à 10:00;1.5 Heure(s);TP;LABINFB14;Electronique-M1-G11-S1
+GUEN.A;LUNDI;10:00 à 11:30;1.5 Heure(s);TP;LABINFB14;Electronique-M1-G11-S1
+GUEN.A;LUNDI;14:00 à 15:30;1.5 Heure(s);Cours;A311;Electronique-M1-G11-S1
+GUEN.A;LUNDI;15:30 à 17:00;1.5 Heure(s);TD;A311;Electronique-M1-G11-S1
+GUEN.A;MERCREDI;08:30 à 10:00;1.5 Heure(s);TP;LABINFA12;Electronique-L3-G11-S1
+GUEN.A;MERCREDI;10:00 à 11:30;1.5 Heure(s);TP;LABINFA12;Electronique-L3-G11-S1
+GUEN.A;MERCREDI;14:00 à 15:30;1.5 Heure(s);Cours;A309;Electronique-L3-G11-S1
+GUEN.A;MERCREDI;15:30 à 17:00;1.5 Heure(s);TD;A309;Electronique-L3-G11-S1
+HABIBES.L;LUNDI;14:00 à 15:30;1.5 Heure(s);Cours;A301;Electrotechnique-M1-G11-S1
+HABIBES.L;MERCREDI;10:00 à 11:30;1.5 Heure(s);Cours;A307;Automatique-L3-G11-S1
+HABIBES.L;MERCREDI;11:30 à 13:00;1.5 Heure(s);Cours;A315;Electrotechnique-1 ING-G11-S1
+HABIBES.L;MERCREDI;14:00 à 15:30;1.5 Heure(s);Cours;A313;Automatique-M1 AII-G11-S1
+HADJ ABDELKADER.M;DIMANCHE;11:30 à 13:00;1.5 Heure(s);Cours;A314;Automatique-M2 AII-G11-S1
+HADJ ABDELKADER.M;DIMANCHE;15:30 à 17:00;1.5 Heure(s);TP;LAPI;Automatique-M2 AII-G11-S1
+HADJ ABDELKADER.M;LUNDI;11:30 à 13:00;1.5 Heure(s);Cours;A316;Electrotechnique-M2-G11-S1
+HADJ ABDELKADER.M;LUNDI;14:00 à 15:30;1.5 Heure(s);TP;Non spécifié;Electrotechnique-M2-G11-S1
+HADJ ABDELKADER.M;LUNDI;15:30 à 17:00;1.5 Heure(s);TP;Non spécifié;Electrotechnique-M2-G11-S1
+HANDOUZI.W;MARDI;14:00 à 15:30;1.5 Heure(s);TP;LABINFA12;Automatique-M1 AII-G11-S1
+HANDOUZI.W;MARDI;15:30 à 17:00;1.5 Heure(s);TP;LABINFA01;Automatique-M1 AII-G11-S1
+HAOUZI.A;MARDI;08:30 à 10:00;1.5 Heure(s);TP;LPFE;Electrotechnique-2 ING-G11-S1
+HAOUZI.A;MARDI;10:00 à 11:30;1.5 Heure(s);TP;LPFE;Electrotechnique-2 ING-G11-S1
+HASNAOUI.S;DIMANCHE;10:00 à 11:30;1.5 Heure(s);TP;LABINFA12;Electrotechnique-1 ING-G11-S1
+HASNAOUI.S;DIMANCHE;11:30 à 13:00;1.5 Heure(s);TP;LABINFA12;Electrotechnique-1 ING-G11-S1
+HASNAOUI.S;MERCREDI;10:00 à 11:30;1.5 Heure(s);Cours;A304;Electrotechnique-L2-G11-S1
+KACEMI.W;DIMANCHE;14:00 à 15:30;1.5 Heure(s);TP;LME2;Electrotechnique-M1-G11-S1
+KACEMI.W;DIMANCHE;15:30 à 17:00;1.5 Heure(s);TP;Non spécifié;Electrotechnique-M1-G11-S1
+KACEMI.W;MARDI;11:30 à 13:00;1.5 Heure(s);Cours;A307;Automatique-L3-G11-S1
+KADDOURI.N;DIMANCHE;08:30 à 10:00;1.5 Heure(s);Cours;A302;Automatique-L2-G11-S1
+KADDOURI.N;DIMANCHE;10:00 à 11:30;1.5 Heure(s);TD;A302;Automatique-L2-G11-S1
+KADDOURI.N;DIMANCHE;11:30 à 13:00;1.5 Heure(s);Cours;A220;Electronique-4 ING-G11-S1
+KADDOURI.N;LUNDI;11:30 à 13:00;1.5 Heure(s);Cours;A304;Electrotechnique-L2-G11-S1
+KADDOURI.N;MARDI;10:00 à 11:30;1.5 Heure(s);Cours;A309;Electronique-L3-G11-S1
+KADDOURI.N;MARDI;11:30 à 13:00;1.5 Heure(s);TD;A304;Electrotechnique-L2-G11-S1
+KEDIM.M;LUNDI;08:30 à 10:00;1.5 Heure(s);Cours;A313;Automatique-M1 AII-G11-S1
+KEDIM.M;LUNDI;10:00 à 11:30;1.5 Heure(s);TD;A313;Automatique-M1 AII-G11-S1
+KEDIM.M;LUNDI;14:00 à 15:30;1.5 Heure(s);TP;LABINFB14;Electronique-4 ING-G11-S1
+KEDIM.M;LUNDI;15:30 à 17:00;1.5 Heure(s);TP;LABINFB14;Electronique-4 ING-G11-S1
+KEDIM.M;JEUDI;10:00 à 11:30;1.5 Heure(s);Cours;A220;Electronique-4 ING-G11-S1
+KELKOUL.B;LUNDI;14:00 à 15:30;1.5 Heure(s);TP;/;Electronique-5 ING-G11-S1
+KELKOUL.B;LUNDI;15:30 à 17:00;1.5 Heure(s);TP;LLOG02;Electronique-5 ING-G11-S1
+KELKOUL.B;MERCREDI;10:00 à 11:30;1.5 Heure(s);Cours;A218;Electronique-5 ING-G11-S1
+KELKOUL.B;MERCREDI;11:30 à 13:00;1.5 Heure(s);TD;A218;Electronique-5 ING-G11-S1
+KERAI.N;MARDI;08:30 à 10:00;1.5 Heure(s);TP;LPFE;Electrotechnique-2 ING-G11-S1
+KERAI.N;MARDI;10:00 à 11:30;1.5 Heure(s);TP;LPFE;Electrotechnique-2 ING-G11-S1
+KERAI.N;MARDI;11:30 à 13:00;1.5 Heure(s);Cours;A216;Electronique-M2-G11-S1
+KERAI.N;MARDI;14:00 à 15:30;1.5 Heure(s);Cours;A214;Electrotechnique-2 ING-G11-S1
+KERAI.N;MARDI;15:30 à 17:00;1.5 Heure(s);TD;A214;Electrotechnique-2 ING-G11-S1
+KERAI.N;MERCREDI;14:00 à 15:30;1.5 Heure(s);TP;LEP;Electronique-M2-G11-S1
+KERAI.N;MERCREDI;15:30 à 17:00;1.5 Heure(s);TP;LEP;Electronique-M2-G11-S1
+LACHACHI.D;LUNDI;14:00 à 15:30;1.5 Heure(s);TP;LFELN2;Electronique-L3-G11-S1
+LACHACHI.D;MARDI;15:30 à 17:00;1.5 Heure(s);TP;LPFE;Electronique-5 ING-G11-S1
+LACHACHI.D;MERCREDI;11:30 à 13:00;1.5 Heure(s);Cours;Non spécifié;Electronique-3 ING-G11-S1
+LACHACHI.D;MERCREDI;11:30 à 13:00;1.5 Heure(s);Cours;Non spécifié;Electronique-L3-G11-S1
+LACHACHI.D;MERCREDI;14:00 à 15:30;1.5 Heure(s);TP;LMELT;Automatique-L2-G11-S1
+LACHACHI.D;MERCREDI;15:30 à 17:00;1.5 Heure(s);TP;LMELT;Automatique-L2-G11-S1
+LACHACHI.D;JEUDI;10:00 à 11:30;1.5 Heure(s);TP;LLOG01;Electronique-3 ING-G11-S1
+LACHACHI.D;JEUDI;11:30 à 13:00;1.5 Heure(s);TP;LLOG01;Electronique-3 ING-G11-S1
+LAHRECHE.A;LUNDI;14:00 à 15:30;1.5 Heure(s);TP;LABINFA08;Automatique-L2-G11-S1
+LAHRECHE.A;LUNDI;15:30 à 17:00;1.5 Heure(s);TP;LABINFA08;Automatique-L2-G11-S1
+LALLAM.A;MERCREDI;14:00 à 15:30;1.5 Heure(s);TP;LEP;Electronique-M2-G11-S1
+LALLAM.A;MERCREDI;15:30 à 17:00;1.5 Heure(s);TP;LEP;Electronique-M2-G11-S1
+LASGAA.S;LUNDI;14:00 à 15:30;1.5 Heure(s);TP;LME1;Automatique-M1 AII-G11-S1
+LASGAA.S;LUNDI;15:30 à 17:00;1.5 Heure(s);TP;Non spécifié;Automatique-M1 AII-G11-S1
+LASGAA.S;MARDI;14:00 à 15:30;1.5 Heure(s);TP;LMELT;Electrotechnique-L2-G11-S1
+LASGAA.S;MARDI;15:30 à 17:00;1.5 Heure(s);TP;LMELT;Electrotechnique-L2-G11-S1
+LAZRAG.M;DIMANCHE;10:00 à 11:30;1.5 Heure(s);Cours;A316;Electrotechnique-M2-G11-S1
+LAZRAG.M;DIMANCHE;11:30 à 13:00;1.5 Heure(s);TD;A316;Electrotechnique-M2-G11-S1
+LAZRAG.M;LUNDI;08:30 à 10:00;1.5 Heure(s);TP;LABINFA01;Electrotechnique-M2-G11-S1
+LAZRAG.M;LUNDI;10:00 à 11:30;1.5 Heure(s);TP;LABINFA01;Electrotechnique-M2-G11-S1
+LAZRAG.M;MARDI;11:30 à 13:00;1.5 Heure(s);Cours;Non spécifié;Electrotechnique-L3-G11-S1
+LAZRAG.M;MARDI;11:30 à 13:00;1.5 Heure(s);Cours;Non spécifié;Electrotechnique-3 ING-G11-S1
+LOUCIF.M;DIMANCHE;14:00 à 15:30;1.5 Heure(s);TP;LABINFA03;Electrotechnique-M2-G11-S1
+LOUCIF.M;DIMANCHE;15:30 à 17:00;1.5 Heure(s);TP;LABINFA03;Electrotechnique-M2-G11-S1
+LOUCIF.M;MARDI;14:00 à 15:30;1.5 Heure(s);TP;LCME;Electrotechnique-M2-G11-S1
+LOUCIF.M;MARDI;15:30 à 17:00;1.5 Heure(s);TP;LCME;Electrotechnique-M2-G11-S1
+LOUCIF.M;MERCREDI;08:30 à 10:00;1.5 Heure(s);TP;LEP;Electrotechnique-L3-G11-S1
+LOUCIF.M;MERCREDI;10:00 à 11:30;1.5 Heure(s);TP;LEP;Electrotechnique-L3-G11-S1
+LOUCIF.M;MERCREDI;11:30 à 13:00;1.5 Heure(s);Cours;Non spécifié;Automatique-M2 AII-G11-S1
+LOUCIF.M;MERCREDI;11:30 à 13:00;1.5 Heure(s);Cours;Non spécifié;Electrotechnique-M2-G11-S1
+MECHERNENE.A;DIMANCHE;10:00 à 11:30;1.5 Heure(s);Cours;A301;Electrotechnique-M1-G11-S1
+MECHERNENE.A;DIMANCHE;11:30 à 13:00;1.5 Heure(s);TD;A301;Electrotechnique-M1-G11-S1
+MECHERNENE.A;DIMANCHE;14:00 à 15:30;1.5 Heure(s);TP;LME2;Electrotechnique-M1-G11-S1
+MECHERNENE.A;DIMANCHE;15:30 à 17:00;1.5 Heure(s);TP;Non spécifié;Electrotechnique-M1-G11-S1
+MECHERNENE.A;LUNDI;08:30 à 10:00;1.5 Heure(s);Cours;LME2;Electrotechnique-3 ING-G11-S1
+MECHERNENE.A;LUNDI;10:00 à 11:30;1.5 Heure(s);Cours;LME2;Electrotechnique-3 ING-G11-S1
+MECHERNENE.A;MARDI;14:00 à 15:30;1.5 Heure(s);TP;LCME;Electrotechnique-M2-G11-S1
+MECHERNENE.A;MARDI;15:30 à 17:00;1.5 Heure(s);TP;LCME;Electrotechnique-M2-G11-S1
+MELIANI.S;MERCREDI;11:30 à 13:00;1.5 Heure(s);Cours;A310;Electrotechnique-L3-G11-S1
+MELIANI.S;JEUDI;08:30 à 10:00;1.5 Heure(s);Cours;A301;Electrotechnique-M1-G11-S1
+MELIANI.S;JEUDI;10:00 à 11:30;1.5 Heure(s);TD;A301;Electrotechnique-M1-G11-S1
+MERAH.M;MERCREDI;10:00 à 11:30;1.5 Heure(s);TP;LELN;Electronique-M2-G11-S1
+MERAH.M;MERCREDI;11:30 à 13:00;1.5 Heure(s);TP;LELN;Electronique-M2-G11-S1
+MERIAH.M;MARDI;08:30 à 10:00;1.5 Heure(s);TP;LAPI;Electronique-4 ING-G11-S1
+MERIAH.M;MARDI;10:00 à 11:30;1.5 Heure(s);TP;LAPI;Electronique-4 ING-G11-S1
+MERIAH.M;MARDI;14:00 à 15:30;1.5 Heure(s);TP;LABINFA06;Electronique-4 ING-G11-S1
+MERIAH.M;MARDI;15:30 à 17:00;1.5 Heure(s);TP;LABINFA06;Electronique-4 ING-G11-S1
+MERIAH.M;MERCREDI;08:30 à 10:00;1.5 Heure(s);Cours;A220;Electronique-4 ING-G11-S1
+MERIAH.M;MERCREDI;14:00 à 15:30;1.5 Heure(s);TP;LABINFA03;Electronique-4 ING-G11-S1
+MERIAH.M;MERCREDI;15:30 à 17:00;1.5 Heure(s);TP;LABINFA03;Electronique-4 ING-G11-S1
+METAHRI.H;DIMANCHE;11:30 à 13:00;1.5 Heure(s);Cours;A302;Automatique-L2-G11-S1
+METAHRI.H;MARDI;08:30 à 10:00;1.5 Heure(s);TP;LPFE;Electrotechnique-2 ING-G11-S1
+METAHRI.H;MARDI;10:00 à 11:30;1.5 Heure(s);TP;LPFE;Electrotechnique-2 ING-G11-S1
+MKEDDER.M;LUNDI;14:00 à 15:30;1.5 Heure(s);TP;Non spécifié;Electrotechnique-M2-G11-S1
+MKEDDER.M;LUNDI;15:30 à 17:00;1.5 Heure(s);TP;Non spécifié;Electrotechnique-M2-G11-S1
+MOULAI KHATIR.A;MARDI;08:30 à 10:00;1.5 Heure(s);Cours;A314;Automatique-M2 AII-G11-S1
+MOULAI KHATIR.A;JEUDI;10:00 à 11:30;1.5 Heure(s);TP;LABINFB15;Automatique-M2 AII-G11-S1
+MOULAI KHATIR.A;JEUDI;11:30 à 13:00;1.5 Heure(s);TP;LABINFB15;Automatique-M2 AII-G11-S1
+NEMMICHE.A;DIMANCHE;08:30 à 10:00;1.5 Heure(s);Cours;LPFE;Electrotechnique-3 ING-G11-S1
+NEMMICHE.A;DIMANCHE;10:00 à 11:30;1.5 Heure(s);Cours;LPFE;Electrotechnique-3 ING-G11-S1
+NEMMICHE.A;LUNDI;10:00 à 11:30;1.5 Heure(s);TP;LMC;Automatique-L3-G11-S1
+NEMMICHE.A;LUNDI;11:30 à 13:00;1.5 Heure(s);TP;LMC;Automatique-L3-G11-S1
+OTMANI.F;DIMANCHE;10:00 à 11:30;1.5 Heure(s);TP;/;Electrotechnique-L2-G11-S1
+OTMANI.F;DIMANCHE;11:30 à 13:00;1.5 Heure(s);TP;/;Electrotechnique-L2-G11-S1
+OTMANI.F;LUNDI;08:30 à 10:00;1.5 Heure(s);Cours;A304;Electrotechnique-L2-G11-S1
+OTMANI.F;LUNDI;10:00 à 11:30;1.5 Heure(s);TD;A304;Electrotechnique-L2-G11-S1
+OTMANI.F;LUNDI;11:30 à 13:00;1.5 Heure(s);Cours;A302;Automatique-L2-G11-S1
+OTMANI.F;LUNDI;14:00 à 15:30;1.5 Heure(s);TP;LABINFA08;Automatique-L2-G11-S1
+OTMANI.F;LUNDI;15:30 à 17:00;1.5 Heure(s);TP;LABINFA08;Automatique-L2-G11-S1
+OTMANI.F;MARDI;08:30 à 10:00;1.5 Heure(s);Cours;A302;Automatique-L2-G11-S1
+OTMANI.F;MARDI;10:00 à 11:30;1.5 Heure(s);TD;A302;Automatique-L2-G11-S1
+OUAHRANI.H;MERCREDI;14:00 à 15:30;1.5 Heure(s);TP;numériques;Electrotechnique-M1-G11-S1
+RAHOU.F;DIMANCHE;11:30 à 13:00;1.5 Heure(s);Cours;A303;Electronique-L2-G11-S1
+RAHOU.F;MARDI;14:00 à 15:30;1.5 Heure(s);TD;A219;Electronique-3 ING-G11-S1
+RAHOU.F;JEUDI;08:30 à 10:00;1.5 Heure(s);Cours;A219;Electronique-3 ING-G11-S1
+RAHOU.F;JEUDI;10:00 à 11:30;1.5 Heure(s);TP;LLOG01;Electronique-3 ING-G11-S1
+RAHOU.F;JEUDI;11:30 à 13:00;1.5 Heure(s);TP;LLOG01;Electronique-3 ING-G11-S1
+ROUIGUEB.H;LUNDI;14:00 à 15:30;1.5 Heure(s);Cours;A214;Electrotechnique-2 ING-G11-S1
+ROUIGUEB.H;MERCREDI;10:00 à 11:30;1.5 Heure(s);TP;LELN;Electronique-M2-G11-S1
+ROUIGUEB.H;MERCREDI;11:30 à 13:00;1.5 Heure(s);TP;LELN;Electronique-M2-G11-S1
+ROUIGUEB.H;JEUDI;10:00 à 11:30;1.5 Heure(s);TP;LABINFB15;Automatique-M2 AII-G11-S1
+ROUIGUEB.H;JEUDI;11:30 à 13:00;1.5 Heure(s);TP;LABINFB15;Automatique-M2 AII-G11-S1
+SADALLAH.N;DIMANCHE;10:00 à 11:30;1.5 Heure(s);TP;LABINFA12;Electrotechnique-1 ING-G11-S1
+SADALLAH.N;DIMANCHE;11:30 à 13:00;1.5 Heure(s);TP;LABINFA12;Electrotechnique-1 ING-G11-S1
+SADALLAH.N;LUNDI;10:00 à 11:30;1.5 Heure(s);TP;LPHYS2;Electrotechnique-1 ING-G11-S1
+SADALLAH.N;LUNDI;11:30 à 13:00;1.5 Heure(s);TP;LPHYS2;Electrotechnique-1 ING-G11-S1
+SAIDI.F;LUNDI;14:00 à 15:30;1.5 Heure(s);TP;LABINFA12;Automatique-L3-G11-S1
+SAIDI.F;LUNDI;15:30 à 17:00;1.5 Heure(s);TP;LABINFA12;Automatique-L3-G11-S1
+SAIDI.F;MARDI;11:30 à 13:00;1.5 Heure(s);Cours;A311;Electronique-M1-G11-S1
+SAIDI.F;MARDI;14:00 à 15:30;1.5 Heure(s);TP;LABINFA08;Electronique-M1-G11-S1
+SAIDI.F;MARDI;15:30 à 17:00;1.5 Heure(s);TP;LABINFA08;Electronique-M1-G11-S1
+SAIDI.F;MERCREDI;14:00 à 15:30;1.5 Heure(s);Cours;A307;Automatique-L3-G11-S1
+SAIDI.F;MERCREDI;15:30 à 17:00;1.5 Heure(s);TD;A307;Automatique-L3-G11-S1
+SBIA.M;MERCREDI;08:30 à 10:00;1.5 Heure(s);Cours;A214;Electrotechnique-2 ING-G11-S1
+SBIA.M;MERCREDI;10:00 à 11:30;1.5 Heure(s);TD;A214;Electrotechnique-2 ING-G11-S1
+SBIA.M;MERCREDI;11:30 à 13:00;1.5 Heure(s);TD;A214;Electrotechnique-2 ING-G11-S1
+SEKKAL.A;DIMANCHE;14:00 à 15:30;1.5 Heure(s);Cours;A214;Electrotechnique-2 ING-G11-S1
+SEKKAL.A;DIMANCHE;15:30 à 17:00;1.5 Heure(s);TD;A214;Electrotechnique-2 ING-G11-S1
+SEKKAL.A;LUNDI;08:30 à 10:00;1.5 Heure(s);TD;A315;Electrotechnique-1 ING-G11-S1
+SEKKAL.A;LUNDI;10:00 à 11:30;1.5 Heure(s);TP;LPHYS2;Electrotechnique-1 ING-G11-S1
+SEKKAL.A;LUNDI;11:30 à 13:00;1.5 Heure(s);TP;LPHYS2;Electrotechnique-1 ING-G11-S1
+SEKKAL.A;MARDI;08:30 à 10:00;1.5 Heure(s);Cours;A315;Electrotechnique-1 ING-G11-S1
+SEKKAL.A;MARDI;10:00 à 11:30;1.5 Heure(s);TD;A315;Electrotechnique-1 ING-G11-S1
+SLAMI.A;LUNDI;10:00 à 11:30;1.5 Heure(s);TP;LMC;Automatique-L3-G11-S1
+SLAMI.A;LUNDI;11:30 à 13:00;1.5 Heure(s);TP;LMC;Automatique-L3-G11-S1
+SLAMI.A;MARDI;08:30 à 10:00;1.5 Heure(s);Cours;A303;Electronique-L2-G11-S1
+SLAMI.A;MARDI;10:00 à 11:30;1.5 Heure(s);TD;A303;Electronique-L2-G11-S1
+VHDL EL HATHOUT.A;JEUDI;10:00 à 11:30;1.5 Heure(s);TP;LABINFB15;Automatique-M2 AII-G11-S1
+VHDL EL HATHOUT.A;JEUDI;11:30 à 13:00;1.5 Heure(s);TP;LABINFB15;Automatique-M2 AII-G11-S1
+VHDL MOULAI KHATIR.A;MARDI;10:00 à 11:30;1.5 Heure(s);TD;A314;Automatique-M2 AII-G11-S1
+YAGOUBI.B;DIMANCHE;08:30 à 10:00;1.5 Heure(s);Cours;A313;Automatique-M1 AII-G11-S1
+YAGOUBI.B;DIMANCHE;10:00 à 11:30;1.5 Heure(s);TD;A313;Automatique-M1 AII-G11-S1
+YAGOUBI.B;LUNDI;10:00 à 11:30;1.5 Heure(s);TP;LABINFA12;Electronique-M2-G11-S1
+YAGOUBI.B;LUNDI;11:30 à 13:00;1.5 Heure(s);TP;LABINFA12;Electronique-M2-G11-S1
+YAGOUBI.B;LUNDI;14:00 à 15:30;1.5 Heure(s);TP;LME1;Automatique-M1 AII-G11-S1
+ZATLA.H;JEUDI;08:30 à 10:00;1.5 Heure(s);Cours;A313;Automatique-M1 AII-G11-S1
+ZATLA.H;JEUDI;10:00 à 11:30;1.5 Heure(s);TD;A313;Automatique-M1 AII-G11-S1
+ZEGHOUDI.A;DIMANCHE;11:30 à 13:00;1.5 Heure(s);Cours;A213;Electrotechnique-3 ING-G11-S1
+ZEGHOUDI.A;LUNDI;08:30 à 10:00;1.5 Heure(s);Cours;LME2;Electrotechnique-3 ING-G11-S1
+ZEGHOUDI.A;LUNDI;10:00 à 11:30;1.5 Heure(s);Cours;LME2;Electrotechnique-3 ING-G11-S1
+ZEGHOUDI.A;LUNDI;14:00 à 15:30;1.5 Heure(s);TP;LABINFA12;Automatique-L3-G11-S1
+ZEGHOUDI.A;LUNDI;15:30 à 17:00;1.5 Heure(s);TP;LABINFA12;Automatique-L3-G11-S1
+ZEGHOUDI.A;MERCREDI;14:00 à 15:30;1.5 Heure(s);Cours;A213;Electrotechnique-3 ING-G11-S1
+ZEGHOUDI.A;MERCREDI;15:30 à 17:00;1.5 Heure(s);Cours;A213;Electrotechnique-3 ING-G11-S1
+ZOUGAGH.N;DIMANCHE;08:30 à 10:00;1.5 Heure(s);Cours;A216;Electronique-M2-G11-S1
+ZOUGAGH.N;DIMANCHE;10:00 à 11:30;1.5 Heure(s);Cours;A311;Electronique-M1-G11-S1
+ZOUGAGH.N;DIMANCHE;11:30 à 13:00;1.5 Heure(s);TD;A311;Electronique-M1-G11-S1
+ZOUGAGH.N;LUNDI;08:30 à 10:00;1.5 Heure(s);TP;LABINFB14;Electronique-M1-G11-S1
+ZOUGAGH.N;LUNDI;10:00 à 11:30;1.5 Heure(s);TP;LABINFB14;Electronique-M1-G11-S1
+ZOUGAGH.N;JEUDI;11:30 à 13:00;1.5 Heure(s);TP;LFELN2;Electronique-4 ING-G11-S1
+ZOUGAGH.N;JEUDI;13:00 à 14:30;1.5 Heure(s);TP;LFELN2;Electronique-4 ING-G11-S1
