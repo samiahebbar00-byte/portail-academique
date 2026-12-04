@@ -336,7 +336,7 @@ st.markdown(
         <span class="univ-title">Université Abou Bekr Belkaïd - Tlemcen | Faculté de Technologie</span>
     </div>
     <div class="portal-title">🎓 Portail Académique & Gestion Intégrée des Emplois du Temps</div>
-    <div class="portal-badge">✨ Espace Enseignants • Spécialités • Listes Étudiants • Classement</div>
+    <div class="portal-badge">✨ Espace Enseignants • Spécialités • Listes Étudiants</div>
 </div>
 """,
     unsafe_allow_html=True,
@@ -659,7 +659,6 @@ def generer_fiche_resume_pdf(
         pdf.line(12, pdf.get_y(), 198, pdf.get_y())
         pdf.ln(5)
 
-        # 1. Informations Enseignant (tableau aligné Label / Valeur)
         _draw_section_banner(pdf, "1. Informations Enseignant")
 
         info_rows = [("Code / Emploi", nom_affiche)]
@@ -711,7 +710,6 @@ def generer_fiche_resume_pdf(
 
         pdf.ln(5)
 
-        # 2. Resume de la Charge Horaire (grille alignée de 5 blocs)
         _draw_section_banner(pdf, "2. Resume de la Charge Horaire")
 
         kpi_items = [
@@ -746,7 +744,6 @@ def generer_fiche_resume_pdf(
 
         pdf.set_xy(12, y_kpi + kpi_h + 5)
 
-        # 3. Detail des Seances (tableau structuré)
         _draw_section_banner(pdf, "3. Detail des Seances")
 
         if not prof_df.empty:
@@ -879,6 +876,8 @@ try:
             st.session_state.selected_domain = "Automatique"
         if st.button("📈 Instrumentation & CE"):
             st.session_state.selected_domain = "Instrumentation"
+        if st.button("🏆 Classement"):
+            st.session_state.selected_domain = "Classement"
 
         if st.session_state.selected_domain is not None:
             if st.button("🏠 Accueil Principal"):
@@ -942,7 +941,59 @@ try:
             return "Liste M2 INST"
         return list(sheets_dict.keys())[0] if sheets_dict else None
 
-    if st.session_state.selected_domain is not None:
+    if st.session_state.selected_domain == "Classement":
+        st.markdown("## 🏆 Classement Général des Enseignants")
+        st.markdown(
+            "Classement des enseignants selon le **volume horaire** et le **nombre de séances**."
+        )
+        st.write("")
+
+        if (
+            not df.empty
+            and "Professeur" in df.columns
+            and "Durée" in df.columns
+        ):
+            df_calc = df.copy()
+            df_calc["Heures_Num"] = (
+                pd.to_numeric(
+                    df_calc["Durée"].astype(str).str.extract(r"([\d.]+)").iloc[:, 0],
+                    errors="coerce",
+                )
+                .fillna(0)
+            )
+            classement_df = (
+                df_calc.groupby("Professeur")
+                .agg(Volume=("Heures_Num", "sum"), Seances=("Professeur", "count"))
+                .reset_index()
+                .sort_values(by="Volume", ascending=False)
+                .reset_index(drop=True)
+            )
+            classement_df.index += 1
+            classement_df.rename(
+                columns={
+                    "Professeur": "Enseignant",
+                    "Volume": "Volume Horaire Total (H)",
+                    "Seances": "Nombre de Séances",
+                },
+                inplace=True,
+            )
+
+            h_class = min(max(len(classement_df) * 35 + 40, 150), 450)
+            st.dataframe(
+                classement_df[
+                    ["Enseignant", "Volume Horaire Total (H)", "Nombre de Séances"]
+                ],
+                use_container_width=True,
+                height=h_class,
+                hide_index=False,
+            )
+        else:
+            st.info("Données de classement indisponibles.")
+
+        if st.button("⬅️ Retour au Portail Principal"):
+            st.session_state.selected_domain = None
+
+    elif st.session_state.selected_domain is not None:
         domaine_choisi = st.session_state.selected_domain
         st.markdown(f"## 🚀 Espace Spécialisé : {domaine_choisi}")
         st.markdown(
@@ -998,143 +1049,162 @@ try:
             st.session_state.selected_domain = None
 
     else:
-        main_tab1, main_tab2 = st.tabs(
-            ["👤 Espace Enseignant & Étudiants", "🏆 Classement Général"]
-        )
+        if nom_prof and nom_prof.strip():
+            nom_recherche = normaliser_recherche_prof(nom_prof)
+            base_nom = nom_recherche.split(".")[0].strip()
 
-        with main_tab1:
-            if nom_prof and nom_prof.strip():
-                nom_recherche = normaliser_recherche_prof(nom_prof)
-                base_nom = nom_recherche.split(".")[0].strip()
+            prof_df = pd.DataFrame()
+            if not df.empty and "Professeur_clean" in df.columns:
+                prof_df = df[df["Professeur_clean"] == nom_recherche]
+                if prof_df.empty and base_nom:
+                    prof_df = df[
+                        df["Professeur_clean"].str.startswith(base_nom, na=False)
+                    ]
 
-                prof_df = pd.DataFrame()
-                if not df.empty and "Professeur_clean" in df.columns:
-                    prof_df = df[df["Professeur_clean"] == nom_recherche]
-                    if prof_df.empty and base_nom:
-                        prof_df = df[
-                            df["Professeur_clean"].str.startswith(base_nom, na=False)
+            ann_match = pd.DataFrame()
+            if (
+                not df_annuaire.empty
+                and "Nom_clean" in df_annuaire.columns
+                and base_nom
+            ):
+                ann_match = df_annuaire[df_annuaire["Nom_clean"] == base_nom]
+                if ann_match.empty:
+                    ann_match = df_annuaire[
+                        df_annuaire["Nom_clean"].str.contains(
+                            base_nom, regex=False, na=False
+                        )
+                    ]
+
+            if not prof_df.empty or not ann_match.empty:
+                nom_complet = ""
+                grade_val = ""
+                spec_val = ""
+                email_val = ""
+                travaux_val = ""
+
+                if not ann_match.empty:
+                    r_ann = ann_match.iloc[0]
+                    nom_complet = (
+                        f"{r_ann.get('Nom', '')} {r_ann.get('Prénom', '')}".strip()
+                    )
+                    grade_val = str(r_ann.get("Grade", "")).strip()
+                    spec_val = str(r_ann.get("Spécialité", "")).strip()
+                    email_val = str(r_ann.get("E-mail", "")).strip()
+                    travaux_val = str(
+                        r_ann.get("Domaines de Recherche & Principaux Travaux", "")
+                    ).strip()
+
+                    email_html = (
+                        f"<p style='margin:4px 0;'><b>✉️ E-mail :</b> {email_val}</p>"
+                        if email_val and email_val.lower() != "nan"
+                        else ""
+                    )
+                    travaux_html = (
+                        f"<p style='margin:6px 0 0 0;'><b>🔬 Ce qu'il fait / Recherche & Travaux :</b> {travaux_val}</p>"
+                        if travaux_val and travaux_val.lower() != "nan"
+                        else ""
+                    )
+
+                    st.markdown(
+                        f"""
+                    <div class="profil-card">
+                        <h3 style="margin:0 0 8px 0; color:#4CAF50;">👨‍🏫 {nom_complet}</h3>
+                        <p style="margin:4px 0;"><b>🎖️ Grade / Cadre :</b> {grade_val} &nbsp;|&nbsp; <b>🎓 Domaine / Spécialité :</b> {spec_val}</p>
+                        {email_html}
+                        {travaux_html}
+                    </div>
+                    """,
+                        unsafe_allow_html=True,
+                    )
+                else:
+                    st.success(
+                        f"🎉 Emploi du temps chargé avec succès pour le Professeur : **{prof_df.iloc[0]['Professeur']}**"
+                    )
+
+                jours_travail = (
+                    prof_df["Jour"].nunique()
+                    if not prof_df.empty and "Jour" in prof_df.columns
+                    else 0
+                )
+                heures_total = (
+                    pd.to_numeric(
+                        prof_df["Durée"]
+                        .astype(str)
+                        .str.extract(r"([\d.]+)")
+                        .iloc[:, 0],
+                        errors="coerce",
+                    )
+                    .fillna(0)
+                    .sum()
+                    if not prof_df.empty and "Durée" in prof_df.columns
+                    else 0
+                )
+                seances_cours = (
+                    len(
+                        prof_df[
+                            prof_df["Type de séance"].astype(str).str.upper()
+                            == "COURS"
                         ]
-
-                ann_match = pd.DataFrame()
-                if (
-                    not df_annuaire.empty
-                    and "Nom_clean" in df_annuaire.columns
-                    and base_nom
-                ):
-                    ann_match = df_annuaire[df_annuaire["Nom_clean"] == base_nom]
-                    if ann_match.empty:
-                        ann_match = df_annuaire[
-                            df_annuaire["Nom_clean"].str.contains(
-                                base_nom, regex=False, na=False
-                            )
+                    )
+                    if not prof_df.empty and "Type de séance" in prof_df.columns
+                    else 0
+                )
+                seances_td = (
+                    len(
+                        prof_df[
+                            prof_df["Type de séance"].astype(str).str.upper()
+                            == "TD"
                         ]
-
-                if not prof_df.empty or not ann_match.empty:
-                    nom_complet = ""
-                    grade_val = ""
-                    spec_val = ""
-                    email_val = ""
-                    travaux_val = ""
-
-                    if not ann_match.empty:
-                        r_ann = ann_match.iloc[0]
-                        nom_complet = (
-                            f"{r_ann.get('Nom', '')} {r_ann.get('Prénom', '')}".strip()
-                        )
-                        grade_val = str(r_ann.get("Grade", "")).strip()
-                        spec_val = str(r_ann.get("Spécialité", "")).strip()
-                        email_val = str(r_ann.get("E-mail", "")).strip()
-                        travaux_val = str(
-                            r_ann.get("Domaines de Recherche & Principaux Travaux", "")
-                        ).strip()
-
-                        email_html = (
-                            f"<p style='margin:4px 0;'><b>✉️ E-mail :</b> {email_val}</p>"
-                            if email_val and email_val.lower() != "nan"
-                            else ""
-                        )
-                        travaux_html = (
-                            f"<p style='margin:6px 0 0 0;'><b>🔬 Ce qu'il fait / Recherche & Travaux :</b> {travaux_val}</p>"
-                            if travaux_val and travaux_val.lower() != "nan"
-                            else ""
-                        )
-
-                        st.markdown(
-                            f"""
-                        <div class="profil-card">
-                            <h3 style="margin:0 0 8px 0; color:#4CAF50;">👨‍🏫 {nom_complet}</h3>
-                            <p style="margin:4px 0;"><b>🎖️ Grade / Cadre :</b> {grade_val} &nbsp;|&nbsp; <b>🎓 Domaine / Spécialité :</b> {spec_val}</p>
-                            {email_html}
-                            {travaux_html}
-                        </div>
-                        """,
-                            unsafe_allow_html=True,
-                        )
-                    else:
-                        st.success(
-                            f"🎉 Emploi du temps chargé avec succès pour le Professeur : **{prof_df.iloc[0]['Professeur']}**"
-                        )
-
-                    jours_travail = (
-                        prof_df["Jour"].nunique()
-                        if not prof_df.empty and "Jour" in prof_df.columns
-                        else 0
                     )
-                    heures_total = (
-                        pd.to_numeric(
-                            prof_df["Durée"]
-                            .astype(str)
-                            .str.extract(r"([\d.]+)")
-                            .iloc[:, 0],
-                            errors="coerce",
-                        )
-                        .fillna(0)
-                        .sum()
-                        if not prof_df.empty and "Durée" in prof_df.columns
-                        else 0
+                    if not prof_df.empty and "Type de séance" in prof_df.columns
+                    else 0
+                )
+                seances_tp = (
+                    len(
+                        prof_df[
+                            prof_df["Type de séance"].astype(str).str.upper()
+                            == "TP"
+                        ]
                     )
-                    seances_cours = (
-                        len(
-                            prof_df[
-                                prof_df["Type de séance"].astype(str).str.upper()
-                                == "COURS"
-                            ]
-                        )
-                        if not prof_df.empty and "Type de séance" in prof_df.columns
-                        else 0
-                    )
-                    seances_td = (
-                        len(
-                            prof_df[
-                                prof_df["Type de séance"].astype(str).str.upper()
-                                == "TD"
-                            ]
-                        )
-                        if not prof_df.empty and "Type de séance" in prof_df.columns
-                        else 0
-                    )
-                    seances_tp = (
-                        len(
-                            prof_df[
-                                prof_df["Type de séance"].astype(str).str.upper()
-                                == "TP"
-                            ]
-                        )
-                        if not prof_df.empty and "Type de séance" in prof_df.columns
-                        else 0
-                    )
+                    if not prof_df.empty and "Type de séance" in prof_df.columns
+                    else 0
+                )
 
-                    nom_affiche = (
-                        prof_df.iloc[0]["Professeur"]
-                        if not prof_df.empty
-                        else (nom_complet or nom_prof.strip())
-                    )
-                    base_filename = "".join(
-                        c if c.isalnum() or c in ("_", "-") else "_"
-                        for c in str(nom_affiche)
-                    )
+                nom_affiche = (
+                    prof_df.iloc[0]["Professeur"]
+                    if not prof_df.empty
+                    else (nom_complet or nom_prof.strip())
+                )
+                base_filename = "".join(
+                    c if c.isalnum() or c in ("_", "-") else "_"
+                    for c in str(nom_affiche)
+                )
 
-                    fiche_texte = generer_fiche_resume_texte(
+                fiche_texte = generer_fiche_resume_texte(
+                    nom_affiche=nom_affiche,
+                    nom_complet=nom_complet,
+                    grade_val=grade_val,
+                    spec_val=spec_val,
+                    email_val=email_val,
+                    travaux_val=travaux_val,
+                    heures_total=heures_total,
+                    jours_travail=jours_travail,
+                    seances_cours=seances_cours,
+                    seances_td=seances_td,
+                    seances_tp=seances_tp,
+                    prof_df=prof_df,
+                )
+
+                dl_col1, dl_col2 = st.columns(2)
+                with dl_col1:
+                    st.download_button(
+                        label="📄 Télécharger Fiche Résumé (TXT)",
+                        data=fiche_texte.encode("utf-8"),
+                        file_name=f"{base_filename}_fiche_resume.txt",
+                        mime="text/plain",
+                    )
+                with dl_col2:
+                    pdf_bytes = generer_fiche_resume_pdf(
                         nom_affiche=nom_affiche,
                         nom_complet=nom_complet,
                         grade_val=grade_val,
@@ -1148,297 +1218,225 @@ try:
                         seances_tp=seances_tp,
                         prof_df=prof_df,
                     )
-
-                    dl_col1, dl_col2 = st.columns(2)
-                    with dl_col1:
+                    if pdf_bytes is not None:
                         st.download_button(
-                            label="📥 Télécharger Fiche Résumé (TXT)",
-                            data=fiche_texte.encode("utf-8"),
-                            file_name=f"{base_filename}_fiche_resume.txt",
-                            mime="text/plain",
+                            label="📕 Télécharger Fiche Résumé (PDF)",
+                            data=pdf_bytes,
+                            file_name=f"{base_filename}_fiche_resume.pdf",
+                            mime="application/pdf",
                         )
-                    with dl_col2:
-                        pdf_bytes = generer_fiche_resume_pdf(
-                            nom_affiche=nom_affiche,
-                            nom_complet=nom_complet,
-                            grade_val=grade_val,
-                            spec_val=spec_val,
-                            email_val=email_val,
-                            travaux_val=travaux_val,
-                            heures_total=heures_total,
-                            jours_travail=jours_travail,
-                            seances_cours=seances_cours,
-                            seances_td=seances_td,
-                            seances_tp=seances_tp,
-                            prof_df=prof_df,
+                    else:
+                        st.caption(
+                            "ℹ️ Export PDF indisponible (`pip install fpdf` requis)."
                         )
-                        if pdf_bytes is not None:
-                            st.download_button(
-                                label="📄 Télécharger Fiche Résumé (PDF)",
-                                data=pdf_bytes,
-                                file_name=f"{base_filename}_fiche_resume.pdf",
-                                mime="application/pdf",
-                            )
-                        else:
-                            st.caption(
-                                "ℹ️ Export PDF indisponible (`pip install fpdf` requis)."
-                            )
 
-                    if not prof_df.empty:
-                        col1, col2, col3, col4 = st.columns(4)
+                if not prof_df.empty:
+                    col1, col2, col3, col4 = st.columns(4)
 
-                        with col1:
-                            st.markdown(
-                                f"""
-                            <div class="card-waw bg-1">
-                                <div class="card-titre">⏱️ Volume Horaire</div>
-                                <div class="card-valeur">{heures_total:g} <span style="font-size:1.2rem">H</span></div>
-                            </div>
-                            """,
-                                unsafe_allow_html=True,
-                            )
+                    with col1:
+                        st.markdown(
+                            f"""
+                        <div class="card-waw bg-1">
+                            <div class="card-titre">⏱️ Volume Horaire</div>
+                            <div class="card-valeur">{heures_total:g} <span style="font-size:1.2rem">H</span></div>
+                        </div>
+                        """,
+                            unsafe_allow_html=True,
+                        )
 
-                        with col2:
-                            st.markdown(
-                                f"""
-                            <div class="card-waw bg-2">
-                                <div class="card-titre">📅 Jours Actifs</div>
-                                <div class="card-valeur">{jours_travail} <span style="font-size:1.2rem">J</span></div>
-                            </div>
-                            """,
-                                unsafe_allow_html=True,
-                            )
+                    with col2:
+                        st.markdown(
+                            f"""
+                        <div class="card-waw bg-2">
+                            <div class="card-titre">📅 Jours Actifs</div>
+                            <div class="card-valeur">{jours_travail} <span style="font-size:1.2rem">J</span></div>
+                        </div>
+                        """,
+                            unsafe_allow_html=True,
+                        )
 
-                        with col3:
-                            st.markdown(
-                                f"""
-                            <div class="card-waw bg-3">
-                                <div class="card-titre">📚 Cours / TD</div>
-                                <div class="card-valeur">{seances_cours} / {seances_td}</div>
-                            </div>
-                            """,
-                                unsafe_allow_html=True,
-                            )
+                    with col3:
+                        st.markdown(
+                            f"""
+                        <div class="card-waw bg-3">
+                            <div class="card-titre">📚 Cours / TD</div>
+                            <div class="card-valeur">{seances_cours} / {seances_td}</div>
+                        </div>
+                        """,
+                            unsafe_allow_html=True,
+                        )
 
-                        with col4:
-                            st.markdown(
-                                f"""
-                            <div class="card-waw bg-4">
-                                <div class="card-titre">🔬 Séances TP</div>
-                                <div class="card-valeur">{seances_tp}</div>
-                            </div>
-                            """,
-                                unsafe_allow_html=True,
-                            )
+                    with col4:
+                        st.markdown(
+                            f"""
+                        <div class="card-waw bg-4">
+                            <div class="card-titre">🔬 Séances TP</div>
+                            <div class="card-valeur">{seances_tp}</div>
+                        </div>
+                        """,
+                            unsafe_allow_html=True,
+                        )
 
-                        st.write("---")
+                    st.write("---")
 
-                        tab1, tab2 = st.tabs(
-                            [
-                                "🗓️ Emploi du temps détaillé",
-                                "👥 Listes Officielles des Étudiants",
+                    tab1, tab2 = st.tabs(
+                        [
+                            "🗓️ Emploi du temps détaillé",
+                            "👥 Listes Officielles des Étudiants",
+                        ]
+                    )
+
+                    with tab1:
+                        st.subheader("Détails des séances programmées")
+                        colonnes_a_afficher = [
+                            c
+                            for c in [
+                                "Jour",
+                                "Horaire",
+                                "Durée",
+                                "Type de séance",
+                                "Salle / Laboratoire",
+                                "Spécialité",
                             ]
+                            if c in prof_df.columns
+                        ]
+                        tableau_final = prof_df[colonnes_a_afficher].reset_index(
+                            drop=True
                         )
 
-                        with tab1:
-                            st.subheader("Détails des séances programmées")
-                            colonnes_a_afficher = [
-                                c
-                                for c in [
-                                    "Jour",
-                                    "Horaire",
-                                    "Durée",
-                                    "Type de séance",
-                                    "Salle / Laboratoire",
-                                    "Spécialité",
-                                ]
-                                if c in prof_df.columns
-                            ]
-                            tableau_final = prof_df[colonnes_a_afficher].reset_index(
-                                drop=True
+                        def style_tableau(row):
+                            type_s = str(row.get("Type de séance", "")).upper()
+                            if "COURS" in type_s:
+                                return [
+                                    "background-color: #1A332A; color: #81C784; font-weight: 600"
+                                ] * len(row)
+                            elif "TD" in type_s:
+                                return [
+                                    "background-color: #1A2639; color: #64B5F6; font-weight: 600"
+                                ] * len(row)
+                            elif "TP" in type_s:
+                                return [
+                                    "background-color: #332B1A; color: #FFB74D; font-weight: 600"
+                                ] * len(row)
+                            return [""] * len(row)
+
+                        try:
+                            styled_table = tableau_final.style.apply(
+                                style_tableau, axis=1
+                            )
+                        except Exception:
+                            styled_table = tableau_final
+
+                        h_t1 = min(max(len(tableau_final) * 40 + 40, 100), 300)
+                        st.dataframe(
+                            styled_table,
+                            use_container_width=True,
+                            height=h_t1,
+                            hide_index=True,
+                        )
+
+                    with tab2:
+                        st.subheader(
+                            "📋 Liste officielle des étudiants par spécialité enseignée"
+                        )
+
+                        if sheets_dict and "Spécialité" in prof_df.columns:
+                            specialites_prof = (
+                                prof_df["Spécialité"].dropna().unique().tolist()
                             )
 
-                            def style_tableau(row):
-                                type_s = str(row.get("Type de séance", "")).upper()
-                                if "COURS" in type_s:
-                                    return [
-                                        "background-color: #1A332A; color: #81C784; font-weight: 600"
-                                    ] * len(row)
-                                elif "TD" in type_s:
-                                    return [
-                                        "background-color: #1A2639; color: #64B5F6; font-weight: 600"
-                                    ] * len(row)
-                                elif "TP" in type_s:
-                                    return [
-                                        "background-color: #332B1A; color: #FFB74D; font-weight: 600"
-                                    ] * len(row)
-                                return [""] * len(row)
-
-                            try:
-                                styled_table = tableau_final.style.apply(
-                                    style_tableau, axis=1
+                            if specialites_prof:
+                                choix_spec = st.selectbox(
+                                    "🎯 Sélectionnez la spécialité de l'enseignement :",
+                                    specialites_prof,
                                 )
-                            except Exception:
-                                styled_table = tableau_final
+                                matched_sheet = get_matched_sheet(choix_spec)
 
-                            h_t1 = min(max(len(tableau_final) * 40 + 40, 100), 300)
-                            st.dataframe(
-                                styled_table,
-                                use_container_width=True,
-                                height=h_t1,
-                                hide_index=True,
-                            )
+                                if matched_sheet and matched_sheet in sheets_dict:
+                                    df_etudiants_spec = sheets_dict[
+                                        matched_sheet
+                                    ].copy()
 
-                        with tab2:
-                            st.subheader(
-                                "📋 Liste officielle des étudiants par spécialité enseignée"
-                            )
-
-                            if sheets_dict and "Spécialité" in prof_df.columns:
-                                specialites_prof = (
-                                    prof_df["Spécialité"].dropna().unique().tolist()
-                                )
-
-                                if specialites_prof:
-                                    choix_spec = st.selectbox(
-                                        "🎯 Sélectionnez la spécialité de l'enseignement :",
-                                        specialites_prof,
-                                    )
-                                    matched_sheet = get_matched_sheet(choix_spec)
-
-                                    if matched_sheet and matched_sheet in sheets_dict:
-                                        df_etudiants_spec = sheets_dict[
-                                            matched_sheet
-                                        ].copy()
-
-                                        st.write("---")
-                                        col_g1, col_g2 = st.columns(2)
-                                        with col_g1:
-                                            st.info(
-                                                f"📁 **Onglet Excel associé :** `{matched_sheet}`"
-                                            )
-                                        with col_g2:
-                                            dispo_groupes = ["Tous (G11 & G12)"]
-                                            if "Groupe" in df_etudiants_spec.columns:
-                                                val_g = (
-                                                    df_etudiants_spec["Groupe"]
-                                                    .dropna()
-                                                    .astype(str)
-                                                    .str.strip()
-                                                    .unique()
-                                                    .tolist()
-                                                )
-                                                dispo_groupes.extend(val_g)
-
-                                            choix_groupe_ui = st.selectbox(
-                                                "👥 Filtrer par Groupe :", dispo_groupes
-                                            )
-
-                                        if (
-                                            choix_groupe_ui != "Tous (G11 & G12)"
-                                            and "Groupe" in df_etudiants_spec.columns
-                                        ):
-                                            df_etudiants_spec = df_etudiants_spec[
+                                    st.write("---")
+                                    col_g1, col_g2 = st.columns(2)
+                                    with col_g1:
+                                        st.info(
+                                            f"📁 **Onglet Excel associé :** `{matched_sheet}`"
+                                        )
+                                    with col_g2:
+                                        dispo_groupes = ["Tous (G11 & G12)"]
+                                        if "Groupe" in df_etudiants_spec.columns:
+                                            val_g = (
                                                 df_etudiants_spec["Groupe"]
+                                                .dropna()
                                                 .astype(str)
                                                 .str.strip()
-                                                .str.upper()
-                                                == choix_groupe_ui.upper()
-                                            ]
+                                                .unique()
+                                                .tolist()
+                                            )
+                                            dispo_groupes.extend(val_g)
 
-                                        st.success(
-                                            f"📊 **Total des étudiants affichés :** **{len(df_etudiants_spec)} étudiants**"
+                                        choix_groupe_ui = st.selectbox(
+                                            "👥 Filtrer par Groupe :", dispo_groupes
                                         )
 
-                                        cols_show = [
-                                            c
-                                            for c in [
-                                                "Groupe",
-                                                "N°",
-                                                "Nom",
-                                                "Prénom",
-                                                "Spécialité",
-                                            ]
-                                            if c in df_etudiants_spec.columns
+                                    if (
+                                        choix_groupe_ui != "Tous (G11 & G12)"
+                                        and "Groupe" in df_etudiants_spec.columns
+                                    ):
+                                        df_etudiants_spec = df_etudiants_spec[
+                                            df_etudiants_spec["Groupe"]
+                                            .astype(str)
+                                            .str.strip()
+                                            .str.upper()
+                                            == choix_groupe_ui.upper()
                                         ]
-                                        h_t2 = min(
-                                            max(len(df_etudiants_spec) * 35 + 40, 150),
-                                            400,
-                                        )
-                                        st.dataframe(
-                                            df_etudiants_spec[cols_show].reset_index(
-                                                drop=True
-                                            ),
-                                            use_container_width=True,
-                                            height=h_t2,
-                                            hide_index=True,
-                                        )
-                                    else:
-                                        st.warning(
-                                            "⚠️ Aucune spécialité trouvée pour cet enseignant."
-                                        )
+
+                                    st.success(
+                                        f"📊 **Total des étudiants affichés :** **{len(df_etudiants_spec)} étudiants**"
+                                    )
+
+                                    cols_show = [
+                                        c
+                                        for c in [
+                                            "Groupe",
+                                            "N°",
+                                            "Nom",
+                                            "Prénom",
+                                            "Spécialité",
+                                        ]
+                                        if c in df_etudiants_spec.columns
+                                    ]
+                                    h_t2 = min(
+                                        max(len(df_etudiants_spec) * 35 + 40, 150),
+                                        400,
+                                    )
+                                    st.dataframe(
+                                        df_etudiants_spec[cols_show].reset_index(
+                                            drop=True
+                                        ),
+                                        use_container_width=True,
+                                        height=h_t2,
+                                        hide_index=True,
+                                    )
                                 else:
                                     st.warning(
                                         "⚠️ Aucune spécialité trouvée pour cet enseignant."
                                     )
                             else:
-                                st.error("❌ Fichier Excel introuvable ou vide.")
-                else:
-                    st.error(
-                        "⚠️ Professeur introuvable. Vérifiez l'orthographe exacte dans la barre latérale."
-                    )
+                                st.warning(
+                                    "⚠️ Aucune spécialité trouvée pour cet enseignant."
+                                )
+                        else:
+                            st.error("❌ Fichier Excel introuvable ou vide.")
             else:
-                st.info(
-                    "👈 **Bienvenue sur le Portail Académique.** Veuillez entrer le nom d'un professeur dans la barre latérale (à gauche) ou explorer les domaines de spécialité pour commencer."
+                st.error(
+                    "⚠️ Professeur introuvable. Vérifiez l'orthographe exacte dans la barre latérale."
                 )
-
-        with main_tab2:
-            st.subheader("🏆 Classement Général des Enseignants")
-            st.caption(
-                "Aperçu analytique de l'activité globale du corps enseignant."
+        else:
+            st.info(
+                "👈 **Bienvenue sur le Portail Académique.** Veuillez entrer le nom d'un professeur dans la barre latérale (à gauche) ou explorer les domaines de spécialité pour commencer."
             )
-
-            if (
-                not df.empty
-                and "Professeur" in df.columns
-                and "Durée" in df.columns
-            ):
-                df_calc = df.copy()
-                df_calc["Heures_Num"] = (
-                    pd.to_numeric(
-                        df_calc["Durée"].astype(str).str.extract(r"([\d.]+)").iloc[:, 0],
-                        errors="coerce",
-                    )
-                    .fillna(0)
-                )
-                classement_df = (
-                    df_calc.groupby("Professeur")
-                    .agg(Volume=("Heures_Num", "sum"), Seances=("Professeur", "count"))
-                    .reset_index()
-                    .sort_values(by="Volume", ascending=False)
-                    .reset_index(drop=True)
-                )
-                classement_df.index += 1
-                classement_df.rename(
-                    columns={
-                        "Professeur": "Enseignant",
-                        "Volume": "Volume Horaire Total (H)",
-                        "Seances": "Nombre de Séances",
-                    },
-                    inplace=True,
-                )
-
-                h_class = min(max(len(classement_df) * 35 + 40, 150), 420)
-                st.dataframe(
-                    classement_df[
-                        ["Enseignant", "Volume Horaire Total (H)", "Nombre de Séances"]
-                    ],
-                    use_container_width=True,
-                    height=h_class,
-                    hide_index=False,
-                )
-            else:
-                st.info("Données de classement indisponibles.")
 
     # Bas de page sobre et apaisé
     st.markdown(
